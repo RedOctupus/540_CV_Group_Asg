@@ -1,0 +1,5 @@
+WiDS 2025 challenge / dataset 页面：
+https://www.widsworldwide.org/events/event/wids-datathon-2025-unraveling-the-mysteries-of-the-female-brain/
+
+ABIDE Preprocessed 数据主页：
+https://preprocessed-connectomes-project.org/abide/download.html
